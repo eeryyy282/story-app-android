@@ -1,0 +1,2 @@
+## Copy this key into your local.properties file (do not commit local.properties)
+MAPS_API_KEY=your_google_maps_api_key_here
